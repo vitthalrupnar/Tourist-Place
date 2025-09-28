@@ -1,0 +1,68 @@
+.customNavbar {
+  background-color: #000 !important;
+  padding-top: 6px !important;
+  padding-bottom: 6px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+}
+
+.logoImg {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fff;
+}
+
+.brandText {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffcc00;
+  letter-spacing: 0.3px;
+}
+
+
+.navItemLink::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 0%; height: 2px;
+  background: #ffcc00;
+  transition: width 0.2s ease;
+}
+.navItemLink:hover::after {
+  width: 100%;
+}
+
+.navItemLink {
+  color: white; 
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navItemLink:hover {
+  color: #ffcc00; 
+}
+
+.active {
+  color: #ffcc00; 
+  border-bottom: 2px solid #ffcc00;
+}
+
+.active::after {
+  width: 100%;
+}
+
+.loginToggle:hover {
+  color: #ffffff !important;
+}
+.loginToggle::after {
+  display: none;
+}
+
+.dropdown-menu.show {
+  animation: fadeIn 120ms ease-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

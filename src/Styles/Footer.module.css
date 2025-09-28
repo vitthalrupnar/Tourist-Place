@@ -1,0 +1,54 @@
+.footer {
+  background-color: #111;
+  color: #fff;
+}
+
+/* Minimal contact form */
+.contactForm {
+  max-width: 300px;
+}
+
+.contactForm input,
+.contactForm textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #666;
+  color: #fff;
+  font-size: 14px;
+}
+
+.contactForm input::placeholder,
+.contactForm textarea::placeholder {
+  color: #aaa;
+}
+
+.contactForm input:focus,
+.contactForm textarea:focus {
+  outline: none;
+  box-shadow: none;
+  border-bottom: 1px solid #f0ad4e;
+  background: transparent;
+  color: #fff;
+}
+
+.footerLink {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footerLink:hover {
+  color: #fff;
+}
+
+.socialIcon {
+  font-size: 1.4rem;
+  margin-left: 12px;
+  color: #bbb;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.socialIcon:hover {
+  color: #f0ad4e;
+  transform: scale(1.2);
+}

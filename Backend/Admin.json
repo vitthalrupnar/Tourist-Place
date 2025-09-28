@@ -1,0 +1,25 @@
+{
+  "admin": [
+    {
+      "name": "Vitthal",
+      "email": "vitthal@04gmail.com",
+      "password": "vitthal",
+      "contact": "701903276",
+      "id": "8fae"
+    },
+    {
+      "id": "196f",
+      "name": "Vitthal Rupnar",
+      "email": "vitthalrupnar0004@gmail.com",
+      "password": "Vitthal@04",
+      "contact": "7019032763"
+    },
+    {
+      "id": "beed",
+      "name": "vaibhavi",
+      "email": "vaibhavi876@gmail.com",
+      "password": "888888888888888",
+      "contact": "9787878787"
+    }
+  ]
+}
