@@ -1,12 +1,38 @@
-# React + Vite
+# 🏞️ Tourist Place (React Project)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a **Tourism Website** built using **React.js**, showcasing famous tourist places, beaches, hill stations, temples, and more from Maharashtra.  
+The project also includes an **Admin Panel** where data is stored and managed using a local **JSON API** powered by `json-server`.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🌍 **Tourism Website**
+  - Responsive Navbar with multiple categories
+  - Pages: Home, Tourist Place, Beaches, Hill Stations, Temples, Gallery, About
+  - Dynamic routing using React Router
+  - Mobile-friendly design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🔐 **Admin Panel**
+  - Admin Login page
+  - Add, Edit, Delete tourism data
+  - Data stored locally via JSON server
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js, React Router, Bootstrap, CSS Modules  
+- **Backend (Mock API):** JSON Server (`npx json-server`)  
+- **Package Manager:** npm  
+- **Version Control:** Git & GitHub  
+
+---
+
+## 📂 Project Structure
+
+# For Admin Panel API (port 5000)
+npx json-server --watch Backend/Admin.json --port=5000
+
+# For Tourism Data API (port 3000)
+npx json-server --watch Backend/Data.json --port=3000
